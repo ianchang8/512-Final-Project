@@ -8,9 +8,9 @@ wheels/
 
 # Virtual environments
 .venv
-
-data/
 .ipynb_checkpoints/
 .DS_Store
 uv.lock
 pyproject.toml
+.python-version
+explore.py
