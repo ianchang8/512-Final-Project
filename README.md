@@ -7,21 +7,21 @@ In the examples examined, a low-rated camera generally continued to receive lowe
 ![Rating trends after negative reviews](plots/dcams1-2.png)
 
 # Repository Structure
+```text
 ├── data/
-│   ├── meta.parquet
-│   └── reviews_filtered.csv
+│   ├── meta_filt.parquet
+│   └── reviews_filtered.csv.gz
 ├── plots/
 │   ├── dcams.png
 │   ├── dcams1-2.png
 │   ├── dcams2.png
 │   ├── dcams3.png
 │   └── falseflag_plot.png
-├── scripts/
-│   └── explore.py
 ├── FinalPresentation.pdf
 ├── FinalProject.ipynb
 ├── FinalProject.pdf
 └── README.md
+```
 
 All processes and code are documented in the FinalProject.ipynb Jupyter Notebook. It's is entirely executable with the data source files under the folder data/. There's a PDF version of the Jupyter Notebook (FinalProject.pdf) in case the code blocks are unexecutable, as well as a presentation pdf file, FinalPresentation.pdf, which is an abstract of the project and has been used in a 3min presentation during class.
 
