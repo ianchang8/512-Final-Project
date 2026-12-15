@@ -1,0 +1,34 @@
+[project]
+name = "512-final-proj"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "ianchang8", email = "i.chang@smt.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "datasets<4.0.0",
+    "matplotlib>=3.11.2",
+    "polars>=2.2.0",
+    "rapidfuzz>=3.14.7",
+]
+
+[project.scripts]
+512-final-proj = "_512_final_proj:main"
+
+[tool.uv.build-backend]
+module-name = "_512_final_proj"
+
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "ruff>=0.17.6",
+]
+
+[tool.uv]
+package = false
